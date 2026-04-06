@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Formulir Lamaran Kerja</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #f8f4fc, #e0d4ec);
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: start;
+    }
+
+    .container {
+      max-width: 600px;
+      width: 100%;
+      margin: auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #4b2a73;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+      color: #333;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #4b2a73;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #5e3a8e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Formulir Lamaran Kerja</h2>
+    <form action="#" method="post">
+      
+      <!-- Identitas -->
+      <div class="form-group">
+        <label for="nama">Nama Lengkap</label>
+        <input type="text" id="nama" name="nama" required>
+        
+        <label for="tgl">Tanggal Lahir</label>
+        <input type="date" id="tgl" name="tanggal_lahir" required>
+        
+        <label for="wa">Nomor WhatsApp</label>
+        <input type="tel" id="wa" name="whatsapp" required>
+        
+        <label for="alamat">Alamat Lengkap</label>
+        <textarea id="alamat" name="alamat" rows="3" required></textarea>
+      </div>
+
+      <!-- Bidang Keahlian -->
+      <div class="form-group">
+        <label for="keahlian">Bidang Keahlian (boleh lebih dari satu)</label>
+        <textarea id="keahlian" name="keahlian" rows="3" placeholder="Contoh: Desain grafis, penulisan konten, video editing" required></textarea>
+      </div>
+
+      <!-- Waktu & Ketersediaan -->
+      <div class="form-group">
+        <label for="setiap_hari">Apakah bisa bekerja setiap hari?</label>
+        <select id="setiap_hari" name="bisa_setiap_hari" required>
+          <option value="">Pilih jawaban</option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+        </select>
+
+        <label for="jam_kerja">Pada jam berapa kamu bekerja?</label>
+        <input type="text" id="jam_kerja" name="jam_kerja" placeholder="Contoh: 09.00 - 17.00 WIB" required>
+      </div>
+
+      <!-- Portofolio -->
+      <div class="form-group">
+        <label for="portofolio">Portofolio</label>
+        <input type="file" id="portofolio" name="portofolio" accept="image/*" required>
+      </div>
+
+      <!-- Metode Pembayaran -->
+      <div class="form-group">
+        <label for="pembayaran">Metode Pembayaran (boleh lebih dari satu)</label>
+        <textarea id="pembayaran" name="pembayaran" rows="3" placeholder="Contoh: BCA - 1234567890 a/n Nama, DANA - 081234567890" required></textarea>
+      </div>
+
+      <!-- Submit Button -->
+      <button type="submit">Kirim</button>
+    </form>
+  </div>
+</body>
+</html>

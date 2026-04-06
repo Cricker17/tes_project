@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Form Pendaftaran Layanan</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #f8f4fc, #e0d4ec);
+      display: flex;
+      justify-content: center;
+      align-items: start;
+      padding: 40px 20px;
+    }
+
+    .form-container {
+      background-color: #ffffff;
+      margin: auto;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      max-width: 600px;
+      width: 100%;
+    }
+
+    h2 {
+      text-align: center;
+      color: #4b2a73;
+      margin-bottom: 25px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      color: #333;
+      font-weight: 600;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="file"],
+    textarea,
+    select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    button {
+      background-color: #4b2a73;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      width: 100%;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #5e3a8e;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Daftarkan Layanan Anda</h2>
+    <form action="#" method="post" enctype="multipart/form-data">
+      <div class="form-group">
+        <label for="nama">Nama Lengkap</label>
+        <input type="text" id="nama" name="nama" required />
+      </div>
+
+      <div class="form-group">
+        <label for="kategori">Jasa yang Anda tawarkan</label>
+        <select id="kategori" name="kategori" required>
+          <option value="">Pilih Kategori</option>
+          <option value="Pijat">Pijat</option>
+          <option value="Pet Grooming">Pet Grooming</option>
+          <option value="Renovasi">Renovasi</option>
+          <option value="Service AC">Service AC</option>
+          <option value="Lainnya">Lainnya</option>
+        </select>
+      </div>
+
+      <div class="form-group" id="lainnyaInput" style="display:none;">
+        <label for="kategori_lainnya">Masukkan kategori lainnya</label>
+        <input type="text" id="kategori_lainnya" name="kategori_lainnya" placeholder="Contoh: Cuci Perabotan">
+      </div>
+      
+      <script>
+        document.getElementById('kategori').addEventListener('change', function () {
+          document.getElementById('lainnyaInput').style.display = 
+            this.value === 'Lainnya' ? 'block' : 'none';
+        });
+      </script>
+
+      <div class="form-group">
+        <label for="deskripsi">Pengalaman Pekerjaan</label>
+        <textarea id="deskripsi" name="deskripsi" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="harga">Harga / Tarif (Rp)</label>
+        <input type="number" id="harga" name="harga" required />
+      </div>
+
+      <div class="form-group">
+        <label for="lokasi">Alamat Tempat Tinggal</label>
+        <input type="text" id="lokasi" name="lokasi" required />
+      </div>
+
+      <div class="form-group">
+        <label for="foto">Foto Diri</label>
+        <input type="file" id="foto" name="foto" accept="image/*" required />
+      </div>
+
+      <div class="form-group">
+        <label for="kontak">Kontak / Nomor HP</label>
+        <input type="text" id="kontak" name="kontak" required />
+      </div>
+
+      <button type="submit">Kirim</button>
+    </form>
+  </div>
+</body>
+</html>

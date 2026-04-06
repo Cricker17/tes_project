@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Layanan Kami</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background: linear-gradient(to bottom, #ffffff, #e0d4ec);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    h1 {
+      color: #4b2a73;
+      margin-bottom: 50px;
+    }
+
+    .layanan-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      max-width: 800px;
+    }
+
+    .layanan {
+      width: 130px;
+      height: 130px;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .layanan img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .layanan:nth-child(1) {
+      transform: translateY(50px);
+    }
+
+    .layanan:nth-child(2) {
+      transform: translateY(0);
+    }
+
+    .layanan:nth-child(3) {
+      transform: translateY(50px);
+    }
+
+    .layanan:nth-child(4) {
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <h1>Layanan Kami</h1>
+  <div class="layanan-container">
+    <div class="layanan">
+      <img src="images/list/PetGrooming.png" alt="Pet Grooming">
+    </div>
+    <div class="layanan">
+      <img src="images/list/Pijat.png" alt="Pijat">
+    </div>
+    <div class="layanan">
+      <img src="images/list/Renovasi.png" alt="Renovasi">
+    </div>
+    <div class="layanan">
+      <img src="images/list/ServiceAC.png" alt="Service AC">
+    </div>
+  </div>
+</body>
+</html>

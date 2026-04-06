@@ -1,0 +1,114 @@
+* {
+    font-family: 'Poppins', sans-serif;
+}
+
+.login {
+    height: 100vh;
+
+}
+
+.header h1 {
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 48px;
+    columns: #000;
+}
+
+.header p {
+    font-family: "Poppins";
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    color: #737373;
+}
+
+.header strong {
+    color: #53346b;
+}
+
+.login-form label {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #000;
+    margin-top: 20px;
+}
+
+.login-form input {
+    background: #fff;
+    border: 1px solid #BCBCBC;
+    box-sizing: border-box;
+    border-radius: 8px;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+}
+
+.login-form a {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    color: #737373;
+    margin: 20px 0;
+    display: block;
+}
+
+.login-form .signin {
+    width: 100%;
+    height: 42px;
+    background: #53346b;
+    border-radius: 8px;
+    color: #fff;
+    border: none;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+}
+
+.login .signin-google {
+    width: 100%;
+    height: 42px;
+    background: #fff;
+    box-sizing: border-box;
+    border-radius: 8px;
+    margin: 10px 0 20px 0;
+}
+
+.login-form span {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    color: #000;
+}
+
+.login-form span a {
+    font-weight: 600;
+}
+
+.login-right h5 {
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 48px;
+    text-align: center;
+    color: #fff;
+    text-shadow: 0px 3px 5px rgba(0, 0, 0, 0.15);
+}
+
+.login-right {
+    height: 100vh;
+    overflow: hidden;
+}
+
+.carousel,
+.carousel-inner,
+.carousel-item {
+    height: 100%;
+}
+
+.carousel-item img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
